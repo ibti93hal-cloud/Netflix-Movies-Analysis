@@ -36,7 +36,33 @@ Python and an interactive web dashboard.
 - data/netflix_data.csv: Original dataset.
 - data/processed.csv: Cleaned dataset.
 - requirements.txt: Required Python libraries.
+## Automation
 
+The project uses Windows Task Scheduler to automatically
+run the refresh_data.py script every hour.
+
+The script:
+- Reads the original Netflix dataset.
+- Cleans and prepares the data.
+- Updates processed.csv.
+- Records execution timestamps and results in refresh.log.
+
+### Execution Results
+
+- Total records: 4,812
+- Total movies: 4,677
+- Exit Code: 0
+- Task execution: Successful
+- Schedule: Every hour
+
+### Manual Execution
+
+```bash
+python refresh_data.py
+```
+
+The automation runs locally on Windows.
+The deployed Render dashboard uses the uploaded dataset.
 ## How to Run
 
 Install the required libraries:
